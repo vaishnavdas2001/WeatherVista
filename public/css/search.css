@@ -1,0 +1,58 @@
+.spage{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background:url('../images/bg.png');
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.container {
+    text-align: center;
+    width: 60%;
+}
+.search-bar {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    border-radius: 30px;
+    border: none;
+    background-color: #efffcc;
+    text-align: center;
+    outline: none;
+}
+.city-list {
+    margin-top: 20px;
+    border: 1px solid #000;
+    border-radius: 5px;
+    overflow: hidden;
+}
+.city {
+    display: flex;
+    align-items: center;
+    padding: 15px;
+    font-size: 18px;
+    border-bottom: 1px solid #000;
+    cursor: pointer;
+}
+.city:last-child {
+    border-bottom: none;
+}
+.icon {
+    margin-right: 10px;
+}
+.see-more {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    border: 1px solid #000;
+    background: transparent;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+.see-more:hover {
+    background: rgba(0, 0, 0, 0.1);
+}
